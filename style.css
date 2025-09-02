@@ -1,0 +1,104 @@
+/* Estilo geral da página */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-top: 30px;
+}
+
+/* Formulário de cadastro */
+form input, form button {
+  font-size: 18px;
+  padding: 10px;
+  margin: 5px;
+}
+
+form button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #45a049;
+}
+
+/* Lista de remédios */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  font-size: 20px;
+  margin: 5px 0;
+}
+
+/* Alerta de remédio - tela cheia */
+#alerta {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white;
+  text-align: center;
+  padding-top: 20%;
+  font-size: 32px;
+  z-index: 9999;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  transition: background-color 0.3s;
+}
+
+#mensagem {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* Botão "Tomei" dentro do alerta */
+#btnTomei {
+  font-size: 28px;
+  padding: 20px 40px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#btnTomei:hover {
+  background-color: #45a049;
+}
+
+/* Status após tomar o remédio */
+#status {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #006400;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 600px) {
+  h1 { font-size: 28px; }
+  h2 { font-size: 22px; }
+  form input, form button { font-size: 16px; padding: 8px; }
+  ul li { font-size: 18px; }
+  #mensagem { font-size: 28px; }
+  #btnTomei { font-size: 24px; padding: 15px 30px; }
+}
+
+
+
